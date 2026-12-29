@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06090e">
+  <meta name="description" content="正弦声共振 ZX Resonant Acoustic Mixing — 吉水中兵近代科技有限公司声共振混合（RAM）技术与装备，音圈电机直驱、双回路自适应加速度控制、无桨叶整场混合。">
+  <meta property="og:title" content="正弦声共振 · ZX Resonant Acoustic Mixing">
+  <meta property="og:image" content="./assets/img/ram_long_logo.png">
+  <title>正弦声共振 · ZX Resonant Acoustic Mixing — 声共振混合技术与装备</title>
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="./assets/img/ram_icon.png">
+  <link rel="apple-touch-icon" href="./assets/img/ram_icon.png">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="正弦声共振首页">
+      <img class="brand-mark" src="./assets/img/ram_icon.png" width="34" height="36" alt="">
+      <span class="brand-text">正弦声共振<small>ZX RESONANT ACOUSTIC MIXING</small></span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#overview">理念</a>
+      <a href="#core">结构</a>
+      <a href="#lab">谐振实验台</a>
+      <a href="#spec">规格</a>
+      <a href="#device">整机</a>
+    </nav>
+    <a class="nav-cta" href="#contact">交流合作 <span>↗</span></a>
+  </header>
+
+  <div class="stage-layer" id="stageLayer">
+    <canvas id="stage" aria-label="可拖拽旋转的正弦声共振平台三维模型"></canvas>
+    <div class="grid-overlay"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="section hero" data-scene="hero">
+      <div class="hero-copy">
+        <img class="hero-logo" src="./assets/img/ram_long_logo.png" alt="正弦声共振标识" width="1184" height="434">
+        <p class="eyebrow"><span class="dot"></span> RESONANT ACOUSTIC MIXING · 声共振混合技术</p>
+        <h1>正弦<span class="thin">声共振</span></h1>
+        <p class="hero-en">ZX RESONANT ACOUSTIC MIXING</p>
+        <p class="hero-lead">以整场谐振代替桨叶，<br>让混合回到可控的物理本质。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lab">体验谐振控制 <span>→</span></a>
+          <a class="btn btn-ghost" href="#core">了解核心结构</a>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <div class="hero-stats">
+          <div><b>VCM</b><span>音圈电机直接激振</span></div>
+          <div><b>~60 Hz / 100 g</b><span>典型谐振与最大加速度</span></div>
+          <div><b>Bladeless</b><span>无桨叶弱剪切混合</span></div>
+        </div>
+        <p class="drag-hint"><span class="mouse-icon"></span> 拖动模型自由旋转 · 向下滚动探索</p>
+      </div>
+    </section>
+
+    <!-- 01 理念 -->
+    <section class="section chapter" id="overview" data-scene="overview">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <span class="chapter-index">01 / 理念</span>
+          <h2>不是更强的搅拌，<br>而是<span class="accent">整场的谐振</span>。</h2>
+          <p class="chapter-lead">正弦声共振（ZX Resonant Acoustic Mixing）的声共振混合（RAM）技术由吉水中兵近代科技有限公司长期技术攻关形成：对盛装物料的容器施加垂直简谐振动，使物料在整体惯性场中形成宏观运动与微观混合的耦合。与依赖空化的超声不同，它以无桨叶介入、全场均匀、可原位混合、免清理的特点，适用于粉体、液体及高黏度多相体系。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <span class="feature-num">01</span>
+            <h3>无桨叶整场混合</h3>
+            <p>声能在容器上行时经底部、下行时经顶盖传入物料，诱发快速润湿与混沌对流；无桨叶接触，避免局部强剪切与交叉污染。</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-num">02</span>
+            <h3>谐振自适应跟踪</h3>
+            <p>载荷与物料耦合会使固有频率漂移。双回路控制以相位法跟踪谐振点、以自适应 PI 调节加速度，抑制固定频率下的幅值漂移。</p>
+          </article>
+          <article class="feature reveal">
+            <span class="feature-num">03</span>
+            <h3>弱剪切与过程强化</h3>
+            <p>无桨、弱剪的整场作用有助于保持物料结构完整性，尤其适合高黏度与高敏感体系；公开研究表明其混合效率较传统工艺可显著提升，且几乎无放大效应。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 核心结构 -->
+    <section class="section chapter" id="core" data-scene="core">
+      <div class="wrap">
+        <div class="chapter-head reveal">
+          <span class="chapter-index">02 / 核心结构</span>
+          <h2>从一圈铜线，<br>到可控的<span class="accent">能量场</span>。</h2>
+          <p class="chapter-lead">本页面聚焦小型桌面设备采用的<strong>音圈电机（VCM）直驱方案</strong>：环形磁轭提供稳定气隙磁场，铜绕组将电流直接转化为轴向推力，经动子轴驱动弹簧—质量谐振台面沿目标轴向往复运动。大尺寸机型采用伺服电机带动偏心块的另一条技术路线，不在本页展示范围内。</p>
+        </div>
+        <div class="structure-list">
+          <div class="structure-item reveal">
+            <span class="structure-tag">MOTOR</span>
+            <div><h3>VCM 音圈激振单元</h3><p>环形磁路 + 多层铜绕组，推力与电流近似线性，响应快、无齿槽转矩，便于电流闭环调节。</p></div>
+            <span class="structure-arrow">↗</span>
+          </div>
+          <div class="structure-item reveal">
+            <span class="structure-tag">STAGE</span>
+            <div><h3>谐振台面 / 玻璃混料罐</h3><p>贯穿式动子轴将音圈与高刚性轻量化台面刚性连接；台面承载厚底直筒玻璃罐与数十颗混合颗粒，弹性悬挂决定系统固有频率。</p></div>
+            <span class="structure-arrow">↗</span>
+          </div>
+          <div class="structure-item reveal">
+            <span class="structure-tag">SENSE</span>
+            <div><h3>隔振基座与加速度反馈</h3><p>四点弹性支脚与对称精密导柱抑制侧向摆动与结构传导噪声；加速度传感器实时反馈参振体响应。</p></div>
+            <span class="structure-arrow">↗</span>
+          </div>
+          <div class="structure-item reveal">
+            <span class="structure-tag">CONTROL</span>
+            <div><h3>双回路自适应控制</h3><p>以力—加速度相位关系在线跟踪谐振频率，外环自适应 PI 稳定加速度幅值，载荷变化时自动收敛。</p></div>
+            <span class="structure-arrow">↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 频率实验台 -->
+    <section class="section chapter lab" id="lab" data-scene="lab">
+      <div class="wrap lab-wrap">
+        <div class="lab-intro reveal">
+          <span class="chapter-index">03 / 交互演示</span>
+          <h2>把频率，<br>调到<span class="accent">共振点</span>。</h2>
+          <p>拖动下面的参数，观察玻璃罐内白色与蓝色两组分颗粒的沸腾与翻滚（两色代表待混的两组物料），右侧波形同步响应。演示对应控制系统中的两个核心给定量：<code>frequency</code> 与 <code>intensity</code>。示意谐振点约 <strong>60 Hz</strong>——接近该点且强度足够时，底板把颗粒持续甩起、两色在罐内翻腾互混；偏离后迅速沉底。</p>
+          <div class="lab-note">* 本页为概念演示：视觉振幅与固有频率做了示意简化；真实系统的谐振点随载荷与物料耦合而移动，由闭环控制实时跟踪。</div>
+        </div>
+        <div class="console reveal">
+          <div class="console-top">
+            <span class="console-title">RESONANCE CONSOLE</span>
+            <span class="console-status"><i class="dot"></i> LIVE</span>
+          </div>
+          <canvas id="wave" width="640" height="126" aria-label="实时谐振波形"></canvas>
+          <div class="console-readout">
+            <div><small>FREQUENCY</small><strong id="freqVal">55.0</strong><span>Hz</span></div>
+            <div><small>INTENSITY</small><strong id="intVal">60</strong><span>%</span></div>
+            <div><small>RESPONSE</small><strong id="respVal">—</strong><span>相对幅值</span></div>
+          </div>
+          <div class="control">
+            <label for="freqRange">频率 <span>Frequency</span></label>
+            <input id="freqRange" type="range" min="1" max="80" step="0.5" value="55">
+          </div>
+          <div class="control">
+            <label for="intRange">强度 <span>Intensity</span></label>
+            <input id="intRange" type="range" min="0" max="100" step="1" value="60">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 规格（浅色区） -->
+    <section class="section paper" id="spec" data-scene="spec">
+      <div class="wrap">
+        <div class="paper-head reveal">
+          <span class="chapter-index">04 / 技术规格</span>
+          <h2>从桌面验证，<br>到<span class="accent">工程放大</span>。</h2>
+          <p>正弦声共振已形成 RAM / RAMG 系列化装备。下列信息整理自公开发表的文献与行业资料，具体机型参数以正式技术文件为准。</p>
+        </div>
+        <div class="spec-grid reveal">
+          <div class="spec-card"><small>代表机型</small><b>RAM100 桌面式</b><span>约 100 mL 级 · 设备约 40 kg</span></div>
+          <div class="spec-card"><small>最大载荷</small><b>100 g – 200 kg</b><span>RAM100 / 500 / 2000 / 5000 / RAMG50 / RAMG200</span></div>
+          <div class="spec-card"><small>最大加速度</small><b>100 g</b><span>系列公开标称值</span></div>
+          <div class="spec-card"><small>典型谐振频率</small><b>约 60 Hz</b><span>随载荷变化 · 闭环自适应跟踪</span></div>
+          <div class="spec-card"><small>激振方式</small><b>音圈电机直驱</b><span>小型机型方案；大型机型为伺服偏心块</span></div>
+          <div class="spec-card"><small>控制方法</small><b>双回路自适应控制</b><span>相位谐振跟踪 + 自适应 PI 加速度调节</span></div>
+        </div>
+        <div class="disclaimer">* 以上为公开资料整理，仅作技术介绍，不构成具体产品的参数承诺。</div>
+      </div>
+    </section>
+
+    <!-- 05 整机形态 -->
+    <section class="section device" id="device">
+      <div class="wrap device-wrap">
+        <div class="device-head reveal">
+          <span class="chapter-index">05 / 整机形态</span>
+          <h2>从核心单元，<br>到<span class="accent">完整设备</span>。</h2>
+          <p>整机依据实机 CAD 模型还原：珍珠白一体机壳、前方斜面触控操作面板、上部透明防护罩与不锈钢夹持支架，四只隔振支脚支撑主机。防护罩可向上掀开，便于装取谐振样品容器。设备外观已申请「声共振混合仪（上下开启式 / 左右开启式）」外观设计专利。下方为整机三维模型，可拖动旋转、切换视角，或点击「打开防护罩」查看内部结构。</p>
+        </div>
+        <div class="device-stage reveal">
+          <div class="device-canvas-wrap">
+            <canvas id="deviceStage" aria-label="可拖拽旋转的整机三维模型"></canvas>
+            <div class="device-status" id="deviceStatus">准备载入整机模型…</div>
+            <span class="device-hint">拖动旋转 · 查看整机</span>
+          </div>
+          <div class="device-views" id="deviceViews">
+            <button type="button" data-view="iso" class="on">等轴</button>
+            <button type="button" data-view="front">正面</button>
+            <button type="button" data-view="side">接口侧</button>
+            <button type="button" data-view="back">背面</button>
+            <button type="button" id="lidToggle">打开防护罩</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+      <div class="wrap footer-inner">
+        <div class="footer-cta">
+          <span class="chapter-index">06 / 交流合作</span>
+          <h2>让谐振，成为<span class="accent">可控的变量</span>。</h2>
+          <p>正弦声共振由吉水中兵近代科技有限公司研发与运营。欢迎就声共振混合工艺验证、装备选型与驱动控制方案开展技术交流。</p>
+          <a class="btn btn-primary" href="mailto:contact@example.com">发起技术沟通 <span>↗</span></a>
+        </div>
+        <div class="footer-meta">
+          <img class="footer-logo" src="./assets/img/ram_long_logo.png" alt="正弦声共振 · ZX Resonant Acoustic Mixing" width="1184" height="434">
+          <p class="footer-brand">正弦声共振 · ZX RESONANT ACOUSTIC MIXING</p>
+          <p>吉水中兵近代科技有限公司</p>
+          <p>声共振混合（RAM）技术与装备 · 概念展示站</p>
+          <p class="copy">© 2026 ZX Resonant Acoustic Mixing. Demo build.</p>
+        </div>
+      </div>
+
+      <!-- 参考文献（置于页面最后） -->
+      <div class="wrap refs" id="refs">
+        <span class="chapter-index">REFERENCES / 参考文献</span>
+        <ol class="refs-list">
+          <li>马宁, 张光斌, 张小凤, 李博豪, 朱士富, 刘红星, 谢中元. 声共振混合技术的应用研究进展[J]. 火炸药学报, 2025, 48(3): 246–264.</li>
+          <li>高宇麒, 马宁, 张彭超, 朱士富, 谢中元. 基于模态分解的声共振流场混合特性研究[J]. 兵器装备工程学报, 2025.</li>
+          <li>Dual-Loop Adaptive Acceleration Control for a Resonant Acoustic Mixer[J]. Journal of Physics: Conference Series, 2025, 3376: 012004.</li>
+        </ol>
+        <p class="refs-note">* 本页技术描述与规格信息整理自上述公开文献及行业公开资料，仅作技术介绍。</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./vendor/three.min.js"></script>
+  <script src="./assets/scene.js"></script>
+  <script src="./assets/device.js"></script>
+  <script src="./assets/main.js"></script>
+</body>
+</html>
