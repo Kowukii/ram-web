@@ -58,9 +58,9 @@
     '1.000,1.000,1.000,1.000': [0xf6f8fa, 0.05, 0.38]    // 白色件
   };
 
-  /* 上盖组件：弧形罩壳 + 密封条 + 内框 + 提手 */
-  var LID = new Set([283, 286, 287, 290, 284, 307, 409]);
-  var SCREEN_MESH = 262;
+  /* 上盖组件：弧形罩壳 + 密封条 + 内框 + 提手（外壳精简版 GLB 的新索引） */
+  var LID = new Set([200, 201, 203, 204, 207, 223, 305]);
+  var SCREEN_MESH = 184;
 
   var pivot = new THREE.Group();
   scene.add(pivot);

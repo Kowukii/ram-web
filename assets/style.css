@@ -325,6 +325,24 @@ input[type=range]::-moz-range-thumb {
 }
 .device-views #lidToggle { border-color: rgba(110, 231, 245, .35); color: #b9e9f2; margin-left: 8px; }
 
+
+/* 常见问题 */
+.faq {
+  position: relative; z-index: 3; min-height: auto;
+  background: radial-gradient(ellipse at 50% 0%, #101a28, #070b12 70%);
+  border-top: 1px solid var(--line);
+  padding: clamp(90px, 12vh, 140px) 0;
+}
+.faq-head { max-width: 640px; }
+.faq-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 44px; }
+.faq-item {
+  background: rgba(10, 15, 24, .5); border: 1px solid rgba(175, 208, 240, .16);
+  border-radius: 16px; padding: 26px 26px 28px;
+  backdrop-filter: blur(18px) saturate(1.1); -webkit-backdrop-filter: blur(18px) saturate(1.1);
+}
+.faq-item h3 { font-size: 18px; font-weight: 500; letter-spacing: .01em; line-height: 1.5; }
+.faq-item p { font-size: 13.5px; line-height: 1.9; color: #b3c3d6; margin-top: 12px; }
+
 /* 页脚 */
 .footer { position: relative; z-index: 3; background: #05080d; padding: clamp(90px, 12vh, 140px) 0 54px; border-top: 1px solid var(--line); }
 .footer-inner { display: flex; justify-content: space-between; gap: 60px; flex-wrap: wrap; }
@@ -365,6 +383,7 @@ input[type=range]::-moz-range-thumb {
   #overview .wrap, #core .wrap, #lab .wrap { width: min(680px, 100% - 48px); margin: 0 auto; }
   .chapter, .lab { padding-top: 90px; }
   .structure-item { grid-template-columns: 80px 1fr 20px; gap: 12px; }
+  .faq-grid { grid-template-columns: 1fr; }
   .footer-inner { flex-direction: column; }
 }
 @media (max-width: 600px) {

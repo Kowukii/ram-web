@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kowukii.github.io/ram-web/sitemap.xml
